@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below. Se você usar esta lista, cite conforme abaixo."
+type: dataset
+title: "perfil-da-empresa-no-google: limites e regras do Perfil da Empresa no Google, campo a campo, com recomendação de preenchimento"
+abstract: "Limits and rules of Google Business Profile (Perfil da Empresa no Google), field by field: name, categories, description, address, service area, hours, phone, links, attributes, services, products, photos, videos, posts, questions and answers, reviews, replies, eligibility and suspension. For each field: limit or size, format, what is not allowed or may lead to suspension, sourced recommendations (Google guidelines or public studies with author and year) and the Google Help Center link, in Portuguese, English and Spanish. No promise of rankings. Curated by Lucas Ferraz."
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/perfil-da-empresa-no-google"
+url: "https://lucasferraz.com"
+keywords:
+  - google-business-profile
+  - perfil-da-empresa-no-google
+  - google-meu-negocio
+  - google-maps
+  - local-seo
+  - seo-local
+  - character-limits
+  - business-profile-guidelines
+  - online-reviews
+  - seo
+  - generative-engine-optimization
+  - geo
+  - brazil
+  - dataset
+  - awesome-list

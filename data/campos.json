@@ -1,0 +1,916 @@
+{
+  "title": "Perfil da Empresa no Google: limites e regras por campo",
+  "checked": "2026-12-18",
+  "fields": [
+    {
+      "id": "nome",
+      "name": {"pt": "Nome da empresa", "en": "Business name", "es": "Nombre de la empresa"},
+      "limit": {
+        "pt": "Sem limite de caracteres publicado pelo Google; a regra é o nome real",
+        "en": "No character limit published by Google; the rule is the real name",
+        "es": "Sin límite de caracteres publicado por Google; la regla es el nombre real"
+      },
+      "format": {
+        "pt": "O nome como aparece de forma consistente na fachada, no site e nos impressos, e como os clientes conhecem a empresa",
+        "en": "The name as used consistently on the storefront, website and stationery, and as known to customers",
+        "es": "El nombre tal como se usa de forma constante en la fachada, el sitio web y la papelería, y como lo conocen los clientes"
+      },
+      "forbidden": [
+        {"pt": "Informação desnecessária no nome, que segundo o Google pode levar à suspensão do perfil", "en": "Unnecessary information in the name, which Google says could result in the suspension of the profile", "es": "Información innecesaria en el nombre, que según Google puede llevar a la suspensión del perfil"},
+        {"pt": "Slogan, código de loja, símbolo de marca registrada, horário, telefone ou URL", "en": "Marketing taglines, store codes, trademark symbols, hours, phone numbers or URLs", "es": "Eslogan, código de tienda, símbolo de marca registrada, horario, teléfono o URL"},
+        {"pt": "Informação de serviço, produto ou localização (por exemplo, o bairro) que não faz parte do nome real", "en": "Service, product or location information (for example, the neighborhood) that is not part of the real name", "es": "Información de servicio, producto o ubicación (por ejemplo, el barrio) que no forma parte del nombre real"},
+        {"pt": "Palavras inteiras em maiúsculas que não são sigla, caracteres especiais e termos jurídicos (Ltda., S.A.) sem prova de uso real", "en": "All caps words that are not acronyms, special characters and legal terms (LLC, Inc.) without real world proof of use", "es": "Palabras enteras en mayúsculas que no son siglas, caracteres especiales y términos jurídicos (S.L., S.A.) sin prueba de uso real"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta colocar endereço, área de atendimento, horário e categoria nos campos próprios, e não no nome",
+            "en": "Google says to put address, service area, hours and category in their own fields, not in the name",
+            "es": "Google indica poner dirección, área de servicio, horario y categoría en sus propios campos, y no en el nombre"
+          },
+          "source_type": "google",
+          "source": "Diretrizes para representar sua empresa no Google",
+          "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"
+        },
+        {
+          "text": {
+            "pt": "Profissional individual pode usar título ou grau (Dr.); profissional único de uma marca usa o formato marca: nome",
+            "en": "An individual practitioner may use a title or degree (Dr.); a sole practitioner of a brand uses the format brand: name",
+            "es": "Un profesional individual puede usar título o grado (Dr.); el profesional único de una marca usa el formato marca: nombre"
+          },
+          "source_type": "google",
+          "source": "Diretrizes para representar sua empresa no Google",
+          "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Diretrizes para representar sua empresa", "en": "Guidelines for representing your business", "es": "Directrices para representar tu empresa"}, "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"},
+        {"title": {"pt": "Editar o Perfil da Empresa", "en": "Edit your Business Profile", "es": "Editar el Perfil de Empresa"}, "url": "https://support.google.com/business/answer/3039617?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "categorias",
+      "name": {"pt": "Categorias", "en": "Categories", "es": "Categorías"},
+      "limit": {
+        "pt": "1 categoria principal e até 9 adicionais (10 no total)",
+        "en": "1 primary category and up to 9 additional ones (10 in total)",
+        "es": "1 categoría principal y hasta 9 adicionales (10 en total)"
+      },
+      "format": {
+        "pt": "Escolhidas da lista do Google, sem criar categoria própria; a primeira é a principal",
+        "en": "Chosen from Google's list, with no custom categories; the first one is the primary",
+        "es": "Elegidas de la lista de Google, sin crear categorías propias; la primera es la principal"
+      },
+      "forbidden": [
+        {"pt": "Usar categorias só como palavra-chave ou para descrever atributos da empresa", "en": "Using categories only as keywords or to describe attributes of the business", "es": "Usar categorías solo como palabra clave o para describir atributos de la empresa"},
+        {"pt": "Usar a categoria de outra empresa que funciona dentro da sua ou que contém a sua", "en": "Using the category of another business that operates inside yours or that contains yours", "es": "Usar la categoría de otra empresa que funciona dentro de la tuya o que contiene la tuya"},
+        {"pt": "Trocar a categoria principal pode exigir nova verificação; mudança significativa de categoria está entre os motivos de suspensão por mudança de identidade", "en": "Changing the primary category may require new verification; a significant category change is among the reasons for suspension due to change of identity", "es": "Cambiar la categoría principal puede exigir una nueva verificación; un cambio significativo de categoría está entre los motivos de suspensión por cambio de identidad"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta usar o menor número de categorias possível, a mais específica que represente o negócio principal, e testar a frase esta empresa É um, e não TEM um",
+            "en": "Google says to use as few categories as possible, the most specific one that represents the core business, and to test the phrase this business IS a, not HAS a",
+            "es": "Google indica usar la menor cantidad de categorías posible, la más específica que represente el negocio principal, y probar la frase esta empresa ES un, y no TIENE un"
+          },
+          "source_type": "google",
+          "source": "Diretrizes para representar sua empresa no Google",
+          "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"
+        },
+        {
+          "text": {
+            "pt": "O Google orienta não escolher uma categoria para cada produto ou serviço; esses itens vão nos campos de serviços e produtos",
+            "en": "Google says not to select a category for every product or service; those go in the services and products fields",
+            "es": "Google indica no elegir una categoría para cada producto o servicio; esos elementos van en los campos de servicios y productos"
+          },
+          "source_type": "google",
+          "source": "Categorias do Perfil da Empresa",
+          "url": "https://support.google.com/business/answer/7249669?hl=pt-BR"
+        },
+        {
+          "text": {
+            "pt": "O estudo de categorias adicionais do BrightLocal (2025, 1.050 locais) encontrou posição média no mapa de 7,6 nos perfis sem categorias adicionais e de 5,9 nos que usavam quatro, com variação por setor; é correlação, não prova de causa",
+            "en": "BrightLocal's additional categories study (2025, 1,050 locations) found an average map position of 7.6 for profiles with no additional categories and 5.9 for those using four, with variation by sector; it is a correlation, not proof of cause",
+            "es": "El estudio de categorías adicionales de BrightLocal (2025, 1.050 locales) encontró una posición media en el mapa de 7,6 en los perfiles sin categorías adicionales y de 5,9 en los que usaban cuatro, con variación por sector; es correlación, no prueba de causa"
+          },
+          "source_type": "study",
+          "source": "BrightLocal, additional GBP categories study, 2025",
+          "url": "https://brightlocal.com/research/study-do-additional-gbp-categories-boost-local-rankings/"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Categorias do Perfil da Empresa", "en": "Business Profile categories", "es": "Categorías del Perfil de Empresa"}, "url": "https://support.google.com/business/answer/7249669?hl=pt-BR"},
+        {"title": {"pt": "Editar o Perfil da Empresa", "en": "Edit your Business Profile", "es": "Editar el Perfil de Empresa"}, "url": "https://support.google.com/business/answer/3039617?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "descricao",
+      "name": {"pt": "Descrição", "en": "Description", "es": "Descripción"},
+      "limit": {"pt": "750 caracteres", "en": "750 characters", "es": "750 caracteres"},
+      "format": {
+        "pt": "Texto simples, sem URL nem HTML, exibido como texto da própria empresa",
+        "en": "Plain text, with no URL or HTML, shown as the business's own words",
+        "es": "Texto simple, sin URL ni HTML, mostrado como texto de la propia empresa"
+      },
+      "forbidden": [
+        {"pt": "Links de qualquer tipo", "en": "Links of any type", "es": "Enlaces de cualquier tipo"},
+        {"pt": "Foco em promoções, preços e vendas (o exemplo oficial em português é Melhor pão de queijo da cidade por R$ 5)", "en": "Focus on promotions, prices and sales (the official example is Best bagels in town for $5)", "es": "Foco en promociones, precios y ventas (el ejemplo oficial es Los mejores bagels de la ciudad por 5 dólares)"},
+        {"pt": "Conteúdo de baixa qualidade, irrelevante ou que distrai, como erro de ortografia, uso exagerado de caracteres e texto sem sentido", "en": "Low quality, irrelevant or distracting content, such as misspellings, gimmicky use of characters and gibberish", "es": "Contenido de baja calidad, irrelevante o que distrae, como errores de ortografía, uso exagerado de caracteres y texto sin sentido"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta descrever o que a empresa oferece, o que a diferencia, há quanto tempo está no mercado e a missão, com foco no negócio e não em promoções",
+            "en": "Google says to describe what the business offers, what sets it apart, how long it has been in business and its mission, focusing on the business and not on promotions",
+            "es": "Google indica describir lo que ofrece la empresa, qué la diferencia, cuánto tiempo lleva en el mercado y su misión, con foco en el negocio y no en promociones"
+          },
+          "source_type": "google",
+          "source": "Diretrizes para representar sua empresa no Google",
+          "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Editar o Perfil da Empresa", "en": "Edit your Business Profile", "es": "Editar el Perfil de Empresa"}, "url": "https://support.google.com/business/answer/3039617?hl=pt-BR"},
+        {"title": {"pt": "Diretrizes para representar sua empresa", "en": "Guidelines for representing your business", "es": "Directrices para representar tu empresa"}, "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "data-de-abertura",
+      "name": {"pt": "Data de abertura", "en": "Opening date", "es": "Fecha de apertura"},
+      "limit": {
+        "pt": "Mês e ano; no passado ou até 1 ano no futuro",
+        "en": "Month and year; in the past or up to 1 year in the future",
+        "es": "Mes y año; en el pasado o hasta 1 año en el futuro"
+      },
+      "format": {
+        "pt": "Perfil com data futura aparece no Google 90 dias antes; depois de aberto, recebe a marca de recém-inaugurado por 90 dias",
+        "en": "A profile with a future date shows on Google 90 days before; after opening, it gets the recently opened label for 90 days",
+        "es": "Un perfil con fecha futura aparece en Google 90 días antes; después de abrir, recibe la etiqueta de recién inaugurado por 90 días"
+      },
+      "forbidden": [
+        {"pt": "Data incorreta. Até a abertura, os usuários não podem sugerir edições nem publicar avaliações ou fotos", "en": "An incorrect date. Until opening, users cannot suggest edits or post reviews or photos", "es": "Una fecha incorrecta. Hasta la apertura, los usuarios no pueden sugerir ediciones ni publicar reseñas o fotos"}
+      ],
+      "recommendations": [],
+      "help": [
+        {"title": {"pt": "Data de abertura", "en": "Opening date", "es": "Fecha de apertura"}, "url": "https://support.google.com/business/answer/9174409?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "endereco",
+      "name": {"pt": "Endereço", "en": "Address", "es": "Dirección"},
+      "limit": {
+        "pt": "Até 5 linhas de endereço (API); sem limite de caracteres publicado",
+        "en": "Up to 5 address lines (API); no published character limit",
+        "es": "Hasta 5 líneas de dirección (API); sin límite de caracteres publicado"
+      },
+      "format": {
+        "pt": "Endereço completo e oficial, com prédio, sala e andar; sem número na rua, marcar o pino no mapa",
+        "en": "Full official street address, with building, suite and floor; with no street number, set the pin on the map",
+        "es": "Dirección completa y oficial, con edificio, oficina y piso; sin número en la calle, marcar el pin en el mapa"
+      },
+      "forbidden": [
+        {"pt": "Caixa postal ou caixa de correio remota (perfil com caixa postal é suspenso)", "en": "P.O. boxes or mailboxes at remote locations (a profile with a P.O. box is suspended)", "es": "Apartado postal o buzón remoto (un perfil con apartado postal se suspende)"},
+        {"pt": "Escritório virtual sem operação no local; coworking só com placa, atendimento e equipe próprios no horário informado", "en": "Virtual offices with no operation on site; coworking only with own signage, customer service and staff during stated hours", "es": "Oficina virtual sin operación en el lugar; coworking solo con cartel, atención y personal propios en el horario informado"},
+        {"pt": "URL ou palavra-chave nas linhas de endereço", "en": "URLs or keywords in the address lines", "es": "URL o palabras clave en las líneas de dirección"},
+        {"pt": "Mudar de local renomeando o perfil, quando a identidade do negócio está ligada ao local: o certo é marcar o perfil como fechado e criar outro", "en": "Moving by renaming the profile when the business identity is tied to the location: the right way is to mark the profile as closed and create another", "es": "Cambiar de local renombrando el perfil, cuando la identidad del negocio está ligada al local: lo correcto es marcar el perfil como cerrado y crear otro"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta usar um endereço preciso e exato, só com o que faz parte do endereço oficial, e mencionar esquina ou ponto de referência só quando o endereço oficial não localiza",
+            "en": "Google says to use a precise, accurate address with only what is part of the official address, and to mention cross streets or landmarks only where the official address does not locate the business",
+            "es": "Google indica usar una dirección precisa y exacta, solo con lo que forma parte de la dirección oficial, y mencionar esquinas o puntos de referencia solo cuando la dirección oficial no ubica el negocio"
+          },
+          "source_type": "google",
+          "source": "Diretrizes para representar sua empresa no Google",
+          "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Editar o endereço", "en": "Edit your address", "es": "Editar la dirección"}, "url": "https://support.google.com/business/answer/2853879?hl=pt-BR"},
+        {"title": {"pt": "Visão geral das políticas do Perfil da Empresa", "en": "Business Profile policies overview", "es": "Resumen de las políticas del Perfil de Empresa"}, "url": "https://support.google.com/business/answer/13762416?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "area-de-atendimento",
+      "name": {"pt": "Área de atendimento", "en": "Service area", "es": "Área de servicio"},
+      "limit": {
+        "pt": "Até 20 áreas; limite total de cerca de 2 horas de carro a partir da sede; sem raio",
+        "en": "Up to 20 areas; overall boundary of about 2 hours of driving from the base; no radius",
+        "es": "Hasta 20 áreas; límite total de unas 2 horas en coche desde la sede; sin radio"
+      },
+      "format": {
+        "pt": "Cidades, CEPs ou outras áreas; edição aprovada leva até 48 horas",
+        "en": "Cities, postal codes or other areas; an approved edit takes up to 48 hours",
+        "es": "Ciudades, códigos postales u otras áreas; una edición aprobada tarda hasta 48 horas"
+      },
+      "forbidden": [
+        {"pt": "Raio de distância em volta da empresa (áreas antigas em raio não podem ser editadas)", "en": "A radius around the business (older radius areas cannot be edited)", "es": "Radio de distancia alrededor de la empresa (las áreas antiguas en radio no se pueden editar)"},
+        {"pt": "Mostrar o endereço quando a empresa não atende clientes nele", "en": "Showing the address when the business does not serve customers there", "es": "Mostrar la dirección cuando la empresa no atiende clientes en ella"},
+        {"pt": "Negócio com restrição de idade (álcool, cannabis, armas) só como área de atendimento, sem fachada", "en": "Age restricted businesses (alcohol, cannabis, weapons) as service area only, with no storefront", "es": "Negocios con restricción de edad (alcohol, cannabis, armas) solo como área de servicio, sin local"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta ocultar o endereço quando a empresa vai até o cliente e não o recebe no local, e ser o mais específico e exato possível nas áreas",
+            "en": "Google says to hide the address when the business goes to the customer and does not serve them on site, and to be as specific and accurate as possible with the areas",
+            "es": "Google indica ocultar la dirección cuando la empresa va al cliente y no lo recibe en el local, y ser lo más específico y exacto posible con las áreas"
+          },
+          "source_type": "google",
+          "source": "Gerenciar a área de cobertura",
+          "url": "https://support.google.com/business/answer/9157481?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Gerenciar a área de cobertura", "en": "Manage your service area", "es": "Gestionar el área de servicio"}, "url": "https://support.google.com/business/answer/9157481?hl=pt-BR"},
+        {"title": {"pt": "Diretrizes para representar sua empresa", "en": "Guidelines for representing your business", "es": "Directrices para representar tu empresa"}, "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "horario",
+      "name": {"pt": "Horário de funcionamento", "en": "Business hours", "es": "Horario de apertura"},
+      "limit": {
+        "pt": "Sem limite numérico publicado; horário regular de atendimento ao cliente",
+        "en": "No published numeric limit; regular customer facing hours",
+        "es": "Sin límite numérico publicado; horario regular de atención al cliente"
+      },
+      "format": {
+        "pt": "Horário em que a empresa atende clientes; o horário sazonal vigente pode ser usado como regular",
+        "en": "Hours when the business serves customers; the current seasonal hours may be used as regular hours",
+        "es": "Horario en que la empresa atiende clientes; el horario de temporada vigente puede usarse como regular"
+      },
+      "forbidden": [
+        {"pt": "Informar horário em negócio cujo horário varia por atividade ou que só atende com hora marcada (hotéis, escolas, cinemas, locais de eventos, entre os exemplos oficiais)", "en": "Setting hours for a business whose hours vary by activity or that serves by appointment only (hotels, schools, cinemas, event venues, among the official examples)", "es": "Informar horario en un negocio cuyo horario varía por actividad o que solo atiende con cita (hoteles, escuelas, cines, lugares de eventos, entre los ejemplos oficiales)"},
+        {"pt": "Horário no nome da empresa", "en": "Hours in the business name", "es": "Horario en el nombre de la empresa"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google traz regras por setor: banco informa o horário do saguão, posto o das bombas e restaurante o do salão, e departamentos têm horário no próprio perfil",
+            "en": "Google gives rules by sector: a bank lists lobby hours, a gas station pump hours and a restaurant dine-in hours, and departments have hours on their own profile",
+            "es": "Google da reglas por sector: un banco informa el horario del vestíbulo, una gasolinera el de los surtidores y un restaurante el del salón, y los departamentos tienen horario en su propio perfil"
+          },
+          "source_type": "google",
+          "source": "Diretrizes para representar sua empresa no Google",
+          "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Diretrizes para representar sua empresa", "en": "Guidelines for representing your business", "es": "Directrices para representar tu empresa"}, "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "horario-especial",
+      "name": {"pt": "Horário especial", "en": "Special hours", "es": "Horario especial"},
+      "limit": {
+        "pt": "Até 6 dias seguidos; cada conjunto de horas até 24 horas",
+        "en": "Up to 6 days in a row; each set of hours up to 24 hours",
+        "es": "Hasta 6 días seguidos; cada conjunto de horas hasta 24 horas"
+      },
+      "format": {
+        "pt": "Para feriados, eventos e fechamentos curtos; só aparece quando o perfil está aberto com horário principal",
+        "en": "For holidays, events and short closures; shows only when the profile is open with main hours",
+        "es": "Para feriados, eventos y cierres cortos; solo aparece cuando el perfil está abierto con horario principal"
+      },
+      "forbidden": [
+        {"pt": "Usar horário especial para fechamento de 7 dias ou mais, ou por prazo incerto: nesse caso, marcar como temporariamente fechado", "en": "Using special hours for a closure of 7 days or more, or of uncertain length: in that case, mark the profile as temporarily closed", "es": "Usar horario especial para un cierre de 7 días o más, o de plazo incierto: en ese caso, marcar como cerrado temporalmente"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta confirmar o horário dos feriados oficiais, mesmo quando é igual ao regular",
+            "en": "Google says to confirm hours for official holidays, even when they are the same as regular hours",
+            "es": "Google indica confirmar el horario de los feriados oficiales, incluso cuando es igual al regular"
+          },
+          "source_type": "google",
+          "source": "Definir horário especial",
+          "url": "https://support.google.com/business/answer/6303076?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Definir horário especial", "en": "Set special hours", "es": "Configurar horario especial"}, "url": "https://support.google.com/business/answer/6303076?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "mais-horarios",
+      "name": {"pt": "Mais horários", "en": "More hours", "es": "Más horarios"},
+      "limit": {
+        "pt": "Um conjunto por tipo de serviço; tipos disponíveis dependem da categoria",
+        "en": "One set per service type; available types depend on the category",
+        "es": "Un conjunto por tipo de servicio; los tipos disponibles dependen de la categoría"
+      },
+      "format": {
+        "pt": "Horário de serviços específicos (entrega, retirada, drive-thru, happy hour); só aparece depois do horário regular",
+        "en": "Hours for specific services (delivery, pickup, drive-through, happy hour); shows only after regular hours are set",
+        "es": "Horario de servicios específicos (entrega, recogida, autoservicio, happy hour); solo aparece después del horario regular"
+      },
+      "forbidden": [
+        {"pt": "Não há vedação própria publicada; valem as diretrizes gerais de informação exata", "en": "No specific prohibition is published; the general guidelines on accurate information apply", "es": "No hay prohibición propia publicada; valen las directrices generales de información exacta"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta que, em geral, mais horários sejam um subconjunto do horário principal",
+            "en": "Google says that, generally, more hours should be a subset of the primary hours",
+            "es": "Google indica que, en general, los horarios adicionales sean un subconjunto del horario principal"
+          },
+          "source_type": "google",
+          "source": "Mais horários",
+          "url": "https://support.google.com/business/answer/9876800?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Mais horários", "en": "More hours", "es": "Más horarios"}, "url": "https://support.google.com/business/answer/9876800?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "telefone",
+      "name": {"pt": "Telefone", "en": "Phone number", "es": "Teléfono"},
+      "limit": {
+        "pt": "1 principal e até 2 adicionais; celular ou fixo, sem fax",
+        "en": "1 primary and up to 2 additional; mobile or landline, no fax",
+        "es": "1 principal y hasta 2 adicionales; móvil o fijo, sin fax"
+      },
+      "format": {
+        "pt": "Número sob controle direto da empresa, que ligue para o local o mais diretamente possível",
+        "en": "A number under the direct control of the business that connects to the location as directly as possible",
+        "es": "Un número bajo control directo de la empresa que conecte con el local lo más directamente posible"
+      },
+      "forbidden": [
+        {"pt": "Número que redireciona para outro que não seja da empresa, inclusive para redes sociais", "en": "A number that redirects or refers to one that is not the business's, including social media pages", "es": "Un número que redirige a otro que no sea de la empresa, incluidas las redes sociales"},
+        {"pt": "Número de tarifa especial (premium), qualquer que seja o valor cobrado", "en": "Premium rate numbers, regardless of the rate charged", "es": "Números de tarifa especial (premium), sea cual sea el valor cobrado"},
+        {"pt": "Telefone no nome da empresa", "en": "Phone number in the business name", "es": "Teléfono en el nombre de la empresa"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta usar um número local em vez do número de uma central de atendimento, sempre que possível",
+            "en": "Google says to use a local phone number instead of a central call center helpline whenever possible",
+            "es": "Google indica usar un número local en lugar del de una central de atención, siempre que sea posible"
+          },
+          "source_type": "google",
+          "source": "Diretrizes para representar sua empresa no Google",
+          "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Editar o Perfil da Empresa", "en": "Edit your Business Profile", "es": "Editar el Perfil de Empresa"}, "url": "https://support.google.com/business/answer/3039617?hl=pt-BR"},
+        {"title": {"pt": "Diretrizes para representar sua empresa", "en": "Guidelines for representing your business", "es": "Directrices para representar tu empresa"}, "url": "https://support.google.com/business/answer/3038177?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "site",
+      "name": {"pt": "Site", "en": "Website", "es": "Sitio web"},
+      "limit": {
+        "pt": "1 URL; sem tamanho máximo publicado",
+        "en": "1 URL; no published maximum length",
+        "es": "1 URL; sin tamaño máximo publicado"
+      },
+      "format": {
+        "pt": "URL completo, com http:// ou https://",
+        "en": "Full URL, including http:// or https://",
+        "es": "URL completa, con http:// o https://"
+      },
+      "forbidden": [
+        {"pt": "URL que redireciona para página que não é da empresa, inclusive para redes sociais", "en": "A URL that redirects or refers to a page that is not the business's, including social media pages", "es": "Una URL que redirige a una página que no es de la empresa, incluidas las redes sociales"},
+        {"pt": "Site cujo conteúdo não é da empresa nem gerenciado por ela", "en": "A website whose content is not owned and managed by the business", "es": "Un sitio cuyo contenido no es de la empresa ni lo gestiona ella"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "A documentação do Google orienta usar a URL que representa aquele local, e não um site genérico da marca ou de todas as unidades",
+            "en": "Google's documentation says to use the URL that represents that individual location, not a generic site for the brand or all locations",
+            "es": "La documentación de Google indica usar la URL que representa ese local, y no un sitio genérico de la marca o de todas las sedes"
+          },
+          "source_type": "google",
+          "source": "Business Information API, accounts.locations",
+          "url": "https://developers.google.com/my-business/reference/businessinformation/rest/v1/accounts.locations"
+        },
+        {
+          "text": {
+            "pt": "O Google orienta confirmar que o Googlebot não está bloqueado no site",
+            "en": "Google says to make sure that Googlebot is not blocked on the site",
+            "es": "Google indica confirmar que Googlebot no está bloqueado en el sitio"
+          },
+          "source_type": "google",
+          "source": "Editar o Perfil da Empresa",
+          "url": "https://support.google.com/business/answer/3039617?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Editar o Perfil da Empresa", "en": "Edit your Business Profile", "es": "Editar el Perfil de Empresa"}, "url": "https://support.google.com/business/answer/3039617?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "links-de-acao",
+      "name": {"pt": "Links de agendamento, pedido e cardápio", "en": "Booking, ordering and menu links", "es": "Enlaces de reserva, pedido y menú"},
+      "limit": {
+        "pt": "Até 10 links por categoria de link (agendamento, reserva, pedido) e 1 link de cardápio ou de serviços",
+        "en": "Up to 10 links per link category (appointment, reservation, ordering) and 1 menu or services link",
+        "es": "Hasta 10 enlaces por categoría de enlace (cita, reserva, pedido) y 1 enlace de menú o de servicios"
+      },
+      "format": {
+        "pt": "Um dos links pode ser marcado como preferido da empresa; links de terceiros podem aparecer sozinhos e podem ser ocultados",
+        "en": "One link can be marked as the business's preferred; third party links may appear on their own and can be hidden",
+        "es": "Uno de los enlaces puede marcarse como preferido de la empresa; los enlaces de terceros pueden aparecer solos y pueden ocultarse"
+      },
+      "forbidden": [
+        {"pt": "Link de cardápio que leva direto a serviço de pedido ou entrega de terceiros", "en": "Menu links that go directly to third party ordering or delivery services", "es": "Enlace de menú que lleva directamente a un servicio de pedido o entrega de terceros"},
+        {"pt": "Cardápio de amostra só com itens populares", "en": "Sample menus with only popular items", "es": "Menú de muestra solo con platos populares"}
+      ],
+      "recommendations": [],
+      "help": [
+        {"title": {"pt": "Links de empresas locais", "en": "Local business links", "es": "Enlaces de empresas locales"}, "url": "https://support.google.com/business/answer/6218037?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "redes-sociais",
+      "name": {"pt": "Links de redes sociais", "en": "Social media links", "es": "Enlaces de redes sociales"},
+      "limit": {
+        "pt": "1 link por plataforma: Facebook, Instagram, LinkedIn, Pinterest, TikTok, X e YouTube",
+        "en": "1 link per platform: Facebook, Instagram, LinkedIn, Pinterest, TikTok, X and YouTube",
+        "es": "1 enlace por plataforma: Facebook, Instagram, LinkedIn, Pinterest, TikTok, X y YouTube"
+      },
+      "format": {
+        "pt": "Recurso disponível só em algumas regiões",
+        "en": "Feature available only in some regions",
+        "es": "Función disponible solo en algunas regiones"
+      },
+      "forbidden": [
+        {"pt": "Perfil de rede social que não é da empresa", "en": "A social media profile that is not the business's", "es": "Un perfil de red social que no es de la empresa"}
+      ],
+      "recommendations": [],
+      "help": [
+        {"title": {"pt": "Adicionar links de redes sociais", "en": "Add social media links", "es": "Añadir enlaces de redes sociales"}, "url": "https://support.google.com/business/answer/13580646?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "atributos",
+      "name": {"pt": "Atributos", "en": "Attributes", "es": "Atributos"},
+      "limit": {
+        "pt": "Sem número máximo publicado; os atributos disponíveis dependem do país e da categoria",
+        "en": "No published maximum; available attributes depend on the country and category",
+        "es": "Sin número máximo publicado; los atributos disponibles dependen del país y la categoría"
+      },
+      "format": {
+        "pt": "Fatuais (acessibilidade, área externa) a empresa edita; subjetivos vêm das respostas de clientes; os de identidade a empresa escolhe incluir ou retirar",
+        "en": "Factual ones (accessibility, outdoor seating) the business edits; subjective ones come from customer input; identity ones the business opts in or out of",
+        "es": "Los factuales (accesibilidad, terraza) los edita la empresa; los subjetivos vienen de los clientes; los de identidad la empresa elige incluirlos o quitarlos"
+      },
+      "forbidden": [
+        {"pt": "Marcar atributo que não é verdadeiro no local; franquia não pode se declarar pequena empresa", "en": "Marking an attribute that is not true at the location; a franchise cannot declare itself a small business", "es": "Marcar un atributo que no es cierto en el local; una franquicia no puede declararse pequeña empresa"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google dá critérios para acessibilidade: entrada com pelo menos 1 metro de largura e sem degrau (ou com rampa), e não marcar sim se só há porta giratória",
+            "en": "Google gives accessibility criteria: an entrance at least 1 meter (3 feet) wide with no steps (or with a ramp), and not marking yes if there are only revolving doors",
+            "es": "Google da criterios de accesibilidad: entrada de al menos 1 metro de ancho y sin escalón (o con rampa), y no marcar sí si solo hay puerta giratoria"
+          },
+          "source_type": "google",
+          "source": "Atributos do Perfil da Empresa",
+          "url": "https://support.google.com/business/answer/9049526?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Atributos do Perfil da Empresa", "en": "Business Profile attributes", "es": "Atributos del Perfil de Empresa"}, "url": "https://support.google.com/business/answer/9049526?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "servicos",
+      "name": {"pt": "Serviços", "en": "Services", "es": "Servicios"},
+      "limit": {
+        "pt": "Sem limite na Central de Ajuda; a API recomenda nome de até 140 caracteres e descrição de até 250, e limita a descrição do serviço estruturado a 300",
+        "en": "No limit in the Help Center; the API recommends names up to 140 characters and descriptions up to 250, and limits the structured service description to 300",
+        "es": "Sin límite en el Centro de Ayuda; la API recomienda nombres de hasta 140 caracteres y descripciones de hasta 250, y limita la descripción del servicio estructurado a 300"
+      },
+      "format": {
+        "pt": "Serviços sugeridos pela categoria ou personalizados, agrupáveis, com preço e descrição opcionais; disponível em algumas categorias",
+        "en": "Services suggested by category or custom ones, which can be grouped, with optional price and description; available for some categories",
+        "es": "Servicios sugeridos por la categoría o personalizados, agrupables, con precio y descripción opcionales; disponible en algunas categorías"
+      },
+      "forbidden": [
+        {"pt": "Palavrão, texto sem sentido, dado pessoal, preço ou telefone no nome do serviço personalizado (serviço que viola a política é rejeitado automaticamente)", "en": "Profanity, gibberish, personal information, prices or phone numbers in custom service names (services that violate the policy are rejected automatically)", "es": "Palabrotas, texto sin sentido, datos personales, precios o teléfonos en el nombre del servicio personalizado (el servicio que viola la política se rechaza automáticamente)"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta escolher primeiro os serviços sugeridos para a categoria e criar um personalizado só quando o serviço não está na lista; o preço vai no campo de preço, nunca no nome",
+            "en": "Google says to pick the services suggested for the category first and create a custom one only when the service is not listed; the price goes in the price field, never in the name",
+            "es": "Google indica elegir primero los servicios sugeridos para la categoría y crear uno personalizado solo cuando el servicio no está en la lista; el precio va en el campo de precio, nunca en el nombre"
+          },
+          "source_type": "google",
+          "source": "Adicionar ou editar serviços",
+          "url": "https://support.google.com/business/answer/9455399?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Adicionar ou editar serviços", "en": "Add or edit services", "es": "Añadir o editar servicios"}, "url": "https://support.google.com/business/answer/9455399?hl=pt-BR"},
+        {"title": {"pt": "Business Information API (ServiceItem)", "en": "Business Information API (ServiceItem)", "es": "Business Information API (ServiceItem)"}, "url": "https://developers.google.com/my-business/reference/businessinformation/rest/v1/accounts.locations"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "produtos",
+      "name": {"pt": "Produtos", "en": "Products", "es": "Productos"},
+      "limit": {
+        "pt": "Editor de produtos só nos EUA, Canadá, Reino Unido e Irlanda; limites de nome, descrição e preço não publicados na Central de Ajuda",
+        "en": "Product editor only in the US, Canada, the UK and Ireland; name, description and price limits not published in the Help Center",
+        "es": "Editor de productos solo en EE. UU., Canadá, Reino Unido e Irlanda; límites de nombre, descripción y precio no publicados en el Centro de Ayuda"
+      },
+      "format": {
+        "pt": "Formulário com campos e imagens do produto, ou o app Local Inventory ligado ao ponto de venda",
+        "en": "A form with fields and product images, or the Local Inventory app connected to the point of sale",
+        "es": "Un formulario con campos e imágenes del producto, o la app Local Inventory conectada al punto de venta"
+      },
+      "forbidden": [
+        {"pt": "Produtos e serviços regulados pela política de anúncios do Shopping, como álcool, tabaco, jogos de azar, serviços financeiros, medicamentos, suplementos não aprovados e dispositivos médicos", "en": "Products and services regulated by the Shopping ads policy, such as alcohol, tobacco, gambling, financial services, pharmaceuticals, unapproved supplements and medical devices", "es": "Productos y servicios regulados por la política de anuncios de Shopping, como alcohol, tabaco, juegos de azar, servicios financieros, medicamentos, suplementos no aprobados y dispositivos médicos"},
+        {"pt": "Enviar produto que viola a política pode levar à remoção do catálogo inteiro, inclusive dos produtos regulares", "en": "Submitting a product that violates the policy may result in removal of the entire catalog, including compliant products", "es": "Enviar un producto que viola la política puede llevar a la retirada del catálogo entero, incluidos los productos regulares"}
+      ],
+      "recommendations": [],
+      "help": [
+        {"title": {"pt": "Editor de produtos", "en": "Product editor", "es": "Editor de productos"}, "url": "https://support.google.com/business/answer/9124203?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "fotos",
+      "name": {"pt": "Fotos", "en": "Photos", "es": "Fotos"},
+      "limit": {
+        "pt": "JPG ou PNG, de 10 KB a 5 MB, mínimo de 250 x 250 px, recomendado 720 x 720 px",
+        "en": "JPG or PNG, 10 KB to 5 MB, minimum 250 x 250 px, recommended 720 x 720 px",
+        "es": "JPG o PNG, de 10 KB a 5 MB, mínimo de 250 x 250 px, recomendado 720 x 720 px"
+      },
+      "format": {
+        "pt": "Aparecem depois da verificação do perfil, em geral em 24 a 48 horas; status pendente, não aprovada ou ativa",
+        "en": "Shown after the profile is verified, usually within 24 to 48 hours; status pending, not approved or live",
+        "es": "Aparecen después de verificar el perfil, en general en 24 a 48 horas; estado pendiente, no aprobada o activa"
+      },
+      "forbidden": [
+        {"pt": "Mídia de baixa qualidade, que pode ser removida sem direito a contestação", "en": "Low quality media, which may be removed with no right to appeal", "es": "Contenido multimedia de baja calidad, que puede retirarse sin derecho a apelación"},
+        {"pt": "Captura de tela, banco de imagens, GIF, colagem, foto muito editada ou manipulada, imagem criada por terceiros, borda ou texto colado", "en": "Screenshots, stock photos, GIFs, collages, heavily edited or manipulated photos, images created by others, borders or pasted text", "es": "Capturas de pantalla, bancos de imágenes, GIF, collages, fotos muy editadas o manipuladas, imágenes creadas por terceros, bordes o texto pegado"},
+        {"pt": "Conteúdo proibido pela política de contribuições do Google Maps", "en": "Content prohibited by the Google Maps contribution policy", "es": "Contenido prohibido por la política de contribuciones de Google Maps"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta fotos reais do próprio local, nítidas, bem iluminadas e sem filtro exagerado, que representem a realidade",
+            "en": "Google says to use real photos of the location itself, sharp, well lit and without excessive filters, that represent reality",
+            "es": "Google indica fotos reales del propio local, nítidas, bien iluminadas y sin filtros exagerados, que representen la realidad"
+          },
+          "source_type": "google",
+          "source": "Adicionar ou remover fotos e vídeos",
+          "url": "https://support.google.com/business/answer/6103862?hl=pt-BR"
+        },
+        {
+          "text": {
+            "pt": "A página de dicas de fotos do Google sugere pelo menos três boas fotos de cada tipo, como fachada, interior, produtos, equipe e trabalho em andamento",
+            "en": "Google's photo tips page suggests at least three good photos of each type, such as exterior, interior, products, team and work in progress",
+            "es": "La página de consejos de fotos de Google sugiere al menos tres buenas fotos de cada tipo, como fachada, interior, productos, equipo y trabajo en curso"
+          },
+          "source_type": "google",
+          "source": "Dicas de fotos para o Perfil da Empresa",
+          "url": "https://support.google.com/business/answer/6123536?hl=en"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Adicionar ou remover fotos e vídeos", "en": "Add or remove photos and videos", "es": "Añadir o quitar fotos y vídeos"}, "url": "https://support.google.com/business/answer/6103862?hl=pt-BR"},
+        {"title": {"pt": "Requisitos de qualidade de fotos e vídeos", "en": "Photo and video quality requirements", "es": "Requisitos de calidad de fotos y vídeos"}, "url": "https://support.google.com/contributionpolicy/answer/7411351?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "logotipo-e-capa",
+      "name": {"pt": "Logotipo e foto de capa", "en": "Logo and cover photo", "es": "Logotipo y foto de portada"},
+      "limit": {
+        "pt": "Mesmas regras das fotos: JPG ou PNG, de 10 KB a 5 MB, mínimo de 250 x 250 px, recomendado 720 x 720 px",
+        "en": "Same rules as photos: JPG or PNG, 10 KB to 5 MB, minimum 250 x 250 px, recommended 720 x 720 px",
+        "es": "Mismas reglas que las fotos: JPG o PNG, de 10 KB a 5 MB, mínimo de 250 x 250 px, recomendado 720 x 720 px"
+      },
+      "format": {
+        "pt": "O logotipo só aparece com nome, endereço válido, categorias, telefone e horário preenchidos; a capa escolhida não tem garantia de ser a primeira imagem",
+        "en": "The logo shows only with name, valid street address, categories, phone and hours filled in; the chosen cover is not guaranteed to be the first image",
+        "es": "El logotipo solo aparece con nombre, dirección válida, categorías, teléfono y horario completos; la portada elegida no tiene garantía de ser la primera imagen"
+      },
+      "forbidden": [
+        {"pt": "Sem vedação própria publicada; valem as regras de qualidade das fotos, e uma capa de baixa qualidade pode ser trocada por foto enviada por usuário", "en": "No specific prohibition published; the photo quality rules apply, and a low quality cover may be replaced by a user submitted photo", "es": "Sin prohibición propia publicada; valen las reglas de calidad de las fotos, y una portada de baja calidad puede sustituirse por una foto enviada por un usuario"}
+      ],
+      "recommendations": [],
+      "help": [
+        {"title": {"pt": "Adicionar ou remover fotos e vídeos", "en": "Add or remove photos and videos", "es": "Añadir o quitar fotos y vídeos"}, "url": "https://support.google.com/business/answer/6103862?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "videos",
+      "name": {"pt": "Vídeos", "en": "Videos", "es": "Vídeos"},
+      "limit": {
+        "pt": "Até 30 segundos, até 75 MB, resolução de 720p ou mais",
+        "en": "Up to 30 seconds, up to 75 MB, 720p resolution or higher",
+        "es": "Hasta 30 segundos, hasta 75 MB, resolución de 720p o más"
+      },
+      "format": {
+        "pt": "Formato de arquivo aceito não publicado na Central de Ajuda",
+        "en": "Accepted file format not published in the Help Center",
+        "es": "Formato de archivo aceptado no publicado en el Centro de Ayuda"
+      },
+      "forbidden": [
+        {"pt": "Vídeo tremido, fora de foco ou corrompido, e o que viola a política de conteúdo", "en": "Shaky, out of focus or corrupted videos, and anything that violates the content policy", "es": "Vídeos movidos, desenfocados o dañados, y lo que viole la política de contenido"}
+      ],
+      "recommendations": [],
+      "help": [
+        {"title": {"pt": "Adicionar ou remover fotos e vídeos", "en": "Add or remove photos and videos", "es": "Añadir o quitar fotos y vídeos"}, "url": "https://support.google.com/business/answer/6103862?hl=pt-BR"},
+        {"title": {"pt": "Requisitos de qualidade de fotos e vídeos", "en": "Photo and video quality requirements", "es": "Requisitos de calidad de fotos y vídeos"}, "url": "https://support.google.com/contributionpolicy/answer/7411351?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "posts",
+      "name": {"pt": "Posts (atualizações, ofertas e eventos)", "en": "Posts (updates, offers and events)", "es": "Publicaciones (novedades, ofertas y eventos)"},
+      "limit": {
+        "pt": "Limite de caracteres não publicado; posts com mais de 6 meses são arquivados, salvo período definido; evento sem horário dura 24 horas",
+        "en": "Character limit not published; posts older than 6 months are archived unless a date range is set; an event without times lasts 24 hours",
+        "es": "Límite de caracteres no publicado; las publicaciones con más de 6 meses se archivan, salvo periodo definido; un evento sin horario dura 24 horas"
+      },
+      "format": {
+        "pt": "Atualização com texto, foto, vídeo e botão; oferta exige título, datas e horário; evento exige título, datas e horário de início e fim; dá para agendar e repetir",
+        "en": "Update with text, photo, video and button; an offer requires a title, dates and times; an event requires a title, dates and start and end times; posts can be scheduled and repeated",
+        "es": "Novedad con texto, foto, vídeo y botón; una oferta exige título, fechas y horario; un evento exige título, fechas y horario de inicio y fin; se puede programar y repetir"
+      },
+      "forbidden": [
+        {"pt": "Telefone, e-mail ou perfil de rede social no texto que não possa ser ligado à empresa (o post pode ser rejeitado)", "en": "Phone numbers, emails or social handles in the text that cannot be tied to the business (the post may be rejected)", "es": "Teléfono, correo o perfil de red social en el texto que no pueda vincularse a la empresa (la publicación puede rechazarse)"},
+        {"pt": "Conteúdo sobre produtos de setores regulados (álcool, tabaco, medicamentos, dispositivos médicos, jogos de azar, armas, serviços financeiros e outros), mesmo quando a empresa pode publicar", "en": "Content about products of regulated sectors (alcohol, tobacco, pharmaceuticals, medical devices, gambling, weapons, financial services and others), even when the business may post", "es": "Contenido sobre productos de sectores regulados (alcohol, tabaco, medicamentos, dispositivos médicos, juegos de azar, armas, servicios financieros y otros), aunque la empresa pueda publicar"},
+        {"pt": "Hotéis não podem criar posts de oferta nem mencionar promoção ou desconto", "en": "Hotels cannot create offer posts or mention promotions or discounts", "es": "Los hoteles no pueden crear ofertas ni mencionar promociones o descuentos"},
+        {"pt": "Link para malware, phishing ou pornografia, conteúdo sexual e linguagem ofensiva", "en": "Links to malware, phishing or pornography, sexual content and offensive language", "es": "Enlaces a malware, phishing o pornografía, contenido sexual y lenguaje ofensivo"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta usar o botão Ligar agora, que leva ao telefone verificado, em vez de escrever o número no texto",
+            "en": "Google says to use the Call now button, which uses the verified phone number, instead of writing the number in the text",
+            "es": "Google indica usar el botón Llamar ahora, que usa el teléfono verificado, en lugar de escribir el número en el texto"
+          },
+          "source_type": "google",
+          "source": "Políticas de conteúdo do Perfil da Empresa",
+          "url": "https://support.google.com/business/answer/10693375?hl=pt-BR"
+        },
+        {
+          "text": {
+            "pt": "O Google orienta título descritivo, datas completas, texto profissional sem caracteres que não acrescentam nada, e botão que leve a um site onde a ação pode ser concluída",
+            "en": "Google says to use a descriptive title, complete dates, professional text without characters that add no value, and a button that leads to a site where the action can be completed",
+            "es": "Google indica título descriptivo, fechas completas, texto profesional sin caracteres que no aportan nada, y un botón que lleve a un sitio donde se pueda completar la acción"
+          },
+          "source_type": "google",
+          "source": "Criar posts no Perfil da Empresa",
+          "url": "https://support.google.com/business/answer/7342169?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Criar posts no Perfil da Empresa", "en": "Create posts on your Business Profile", "es": "Crear publicaciones en el Perfil de Empresa"}, "url": "https://support.google.com/business/answer/7342169?hl=pt-BR"},
+        {"title": {"pt": "Políticas de conteúdo do Perfil da Empresa", "en": "Business Profile content policies", "es": "Políticas de contenido del Perfil de Empresa"}, "url": "https://support.google.com/business/answer/10693375?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "perguntas-e-respostas",
+      "name": {"pt": "Perguntas e respostas", "en": "Questions and answers", "es": "Preguntas y respuestas"},
+      "limit": {
+        "pt": "A API de perguntas e respostas foi descontinuada em 3 de novembro de 2025; a Central de Ajuda não publica o fim nem um substituto do recurso",
+        "en": "The Q&A API was discontinued on 3 November 2025; the Help Center does not publish the end of the feature or a replacement",
+        "es": "La API de preguntas y respuestas se discontinuó el 3 de noviembre de 2025; el Centro de Ayuda no publica el fin ni un sustituto de la función"
+      },
+      "format": {
+        "pt": "O Google informou estar atualizando a funcionalidade e a experiência de perguntas e respostas; não é mais possível ler nem publicar perguntas pela API",
+        "en": "Google said it was updating the Q&A functionality and user experience; questions and answers can no longer be read or posted through the API",
+        "es": "Google informó que estaba actualizando la funcionalidad y la experiencia de preguntas y respuestas; ya no es posible leer ni publicar preguntas por la API"
+      },
+      "forbidden": [
+        {"pt": "Valia a política de contribuições do Google Maps; sem regra nova publicada", "en": "The Google Maps contribution policy applied; no new rule published", "es": "Valía la política de contribuciones de Google Maps; sin regla nueva publicada"}
+      ],
+      "recommendations": [],
+      "help": [
+        {"title": {"pt": "Datas de desativação das APIs do Perfil da Empresa", "en": "Business Profile APIs sunset dates", "es": "Fechas de retirada de las API del Perfil de Empresa"}, "url": "https://developers.google.com/my-business/content/sunset-dates"},
+        {"title": {"pt": "Changelog da API de perguntas e respostas", "en": "Q&A API change log", "es": "Registro de cambios de la API de preguntas y respuestas"}, "url": "https://developers.google.com/my-business/content/qanda/change-log"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "avaliacoes",
+      "name": {"pt": "Pedido de avaliações", "en": "Asking for reviews", "es": "Solicitud de reseñas"},
+      "limit": {
+        "pt": "Sem limite de quantidade; o pedido é feito pelo link ou QR code oficial do perfil, e quem avalia precisa de Conta do Google",
+        "en": "No quantity limit; the request uses the profile's official link or QR code, and the reviewer needs a Google Account",
+        "es": "Sin límite de cantidad; la solicitud se hace con el enlace o código QR oficial del perfil, y quien reseña necesita una Cuenta de Google"
+      },
+      "format": {
+        "pt": "Link ou QR code gerado no Perfil da Empresa (o QR code só no navegador do computador), para enviar por e-mail, WhatsApp, redes, comprovante ou expor na loja",
+        "en": "Link or QR code generated in the Business Profile (the QR code only in a desktop browser), to send by email, WhatsApp, social media, receipt or display in the store",
+        "es": "Enlace o código QR generado en el Perfil de Empresa (el QR solo en el navegador del ordenador), para enviar por correo, WhatsApp, redes, comprobante o exhibir en la tienda"
+      },
+      "forbidden": [
+        {"pt": "Oferecer incentivo (pagamento, desconto, brinde, serviço grátis) em troca de avaliação ou da remoção de avaliação negativa", "en": "Offering incentives (payment, discounts, free goods or services) in exchange for a review or for removing a negative review", "es": "Ofrecer incentivos (pago, descuento, regalo, servicio gratis) a cambio de una reseña o de retirar una reseña negativa"},
+        {"pt": "Desencorajar avaliação negativa ou pedir avaliação só a clientes satisfeitos", "en": "Discouraging negative reviews or asking only satisfied customers for reviews", "es": "Desalentar reseñas negativas o pedir reseñas solo a clientes satisfechos"},
+        {"pt": "Exigir ou pressionar a avaliação no local, pedir conteúdo específico ou dar à equipe meta de número de avaliações", "en": "Requiring or pressuring reviews on site, asking for specific content or giving staff a target number of reviews", "es": "Exigir o presionar la reseña en el local, pedir contenido específico o dar al equipo una meta de número de reseñas"},
+        {"pt": "Avaliação com conflito de interesse (funcionário, ex-funcionário, parente, concorrente) ou postada em várias contas", "en": "Reviews with a conflict of interest (employee, former employee, relative, competitor) or posted from several accounts", "es": "Reseñas con conflicto de interés (empleado, exempleado, familiar, competidor) o publicadas desde varias cuentas"},
+        {"pt": "A sanção inclui bloquear novas avaliações por um período, despublicar avaliações e exibir aviso público de que avaliações falsas foram removidas", "en": "Sanctions include blocking new reviews for a period, unpublishing reviews and showing a public notice that fake reviews were removed", "es": "La sanción incluye bloquear nuevas reseñas por un periodo, despublicar reseñas y mostrar un aviso público de que se retiraron reseñas falsas"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google permite pedir e incentivar avaliações que representem uma experiência real, sem oferecer nada em troca, e lembra que um conjunto com avaliações positivas e negativas parece mais confiável",
+            "en": "Google allows asking for and encouraging reviews that reflect a genuine experience, without offering anything in return, and notes that a mix of positive and negative reviews looks more trustworthy",
+            "es": "Google permite pedir y animar reseñas que representen una experiencia real, sin ofrecer nada a cambio, y recuerda que un conjunto con reseñas positivas y negativas parece más confiable"
+          },
+          "source_type": "google",
+          "source": "Dicas para receber e responder avaliações",
+          "url": "https://support.google.com/business/answer/3474122?hl=pt-BR"
+        },
+        {
+          "text": {
+            "pt": "A pesquisa de consumidores do BrightLocal (2026, 1.002 adultos nos EUA, opinião declarada) encontrou que 74% procuram avaliações escritas nos últimos três meses",
+            "en": "BrightLocal's consumer survey (2026, 1,002 US adults, self reported) found that 74% look for reviews written in the last three months",
+            "es": "La encuesta a consumidores de BrightLocal (2026, 1.002 adultos en EE. UU., opinión declarada) encontró que el 74% busca reseñas escritas en los últimos tres meses"
+          },
+          "source_type": "study",
+          "source": "BrightLocal, Local Consumer Review Survey 2026",
+          "url": "https://www.brightlocal.com/research/local-consumer-review-survey/"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Conteúdo proibido e restrito (Google Maps)", "en": "Prohibited and restricted content (Google Maps)", "es": "Contenido prohibido y restringido (Google Maps)"}, "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR"},
+        {"title": {"pt": "Pedir avaliações com link ou QR code", "en": "Ask for reviews with a link or QR code", "es": "Pedir reseñas con enlace o código QR"}, "url": "https://support.google.com/business/answer/16816815?hl=pt-BR"},
+        {"title": {"pt": "Restrições por engajamento falso", "en": "Restrictions for fake engagement", "es": "Restricciones por interacción falsa"}, "url": "https://support.google.com/business/answer/14114287?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "respostas-a-avaliacoes",
+      "name": {"pt": "Respostas a avaliações", "en": "Replies to reviews", "es": "Respuestas a reseñas"},
+      "limit": {
+        "pt": "Limite de caracteres não publicado; a resposta passa por análise de política, em geral em até 10 minutos e às vezes até 30 dias",
+        "en": "Character limit not published; the reply goes through policy review, usually within 10 minutes and sometimes up to 30 days",
+        "es": "Límite de caracteres no publicado; la respuesta pasa por revisión de política, en general en hasta 10 minutos y a veces hasta 30 días"
+      },
+      "format": {
+        "pt": "Resposta pública, em nome da empresa, só com o perfil verificado; o autor é avisado e pode mudar a avaliação; a resposta pode ser editada",
+        "en": "Public reply, in the business's name, only with a verified profile; the reviewer is notified and may change the review; the reply can be edited",
+        "es": "Respuesta pública, en nombre de la empresa, solo con el perfil verificado; el autor recibe aviso y puede cambiar la reseña; la respuesta se puede editar"
+      },
+      "forbidden": [
+        {"pt": "Expor dados privados do cliente ou atacar quem avaliou; valem as políticas de conteúdo", "en": "Exposing the customer's private data or attacking the reviewer; the content policies apply", "es": "Exponer datos privados del cliente o atacar a quien reseñó; valen las políticas de contenido"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta respostas curtas, simples e personalizadas, sem tom de venda nem oferta, em tempo hábil e, nas negativas, admitir o erro e levar a conversa para o contato direto",
+            "en": "Google says to keep replies short, simple and personal, with no sales tone or offers, timely, and, for negative reviews, to own the mistake and take the conversation to direct contact",
+            "es": "Google indica respuestas cortas, simples y personalizadas, sin tono de venta ni ofertas, a tiempo y, en las negativas, admitir el error y llevar la conversación al contacto directo"
+          },
+          "source_type": "google",
+          "source": "Dicas para receber e responder avaliações",
+          "url": "https://support.google.com/business/answer/3474122?hl=pt-BR"
+        },
+        {
+          "text": {
+            "pt": "A pesquisa de consumidores do BrightLocal (2026, 1.002 adultos nos EUA, opinião declarada) encontrou que 89% esperam que o dono responda às avaliações",
+            "en": "BrightLocal's consumer survey (2026, 1,002 US adults, self reported) found that 89% expect business owners to respond to reviews",
+            "es": "La encuesta a consumidores de BrightLocal (2026, 1.002 adultos en EE. UU., opinión declarada) encontró que el 89% espera que el dueño responda a las reseñas"
+          },
+          "source_type": "study",
+          "source": "BrightLocal, Local Consumer Review Survey 2026",
+          "url": "https://www.brightlocal.com/research/local-consumer-review-survey/"
+        },
+        {
+          "text": {
+            "pt": "Um estudo da Marketing Science (2017) com hotéis no TripAdvisor encontrou que, depois de começarem a responder, eles receberam em média cerca de 0,12 estrela a mais e 12% mais avaliações; não é dado do Google",
+            "en": "A Marketing Science study (2017) of hotels on TripAdvisor found that after they started replying they received on average about 0.12 more stars and 12% more reviews; it is not Google data",
+            "es": "Un estudio de Marketing Science (2017) con hoteles en TripAdvisor encontró que, después de empezar a responder, recibieron en promedio unas 0,12 estrellas más y un 12% más de reseñas; no son datos de Google"
+          },
+          "source_type": "study",
+          "source": "Marketing Science, vol. 36, n. 5, 2017",
+          "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2017.1043"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Ler e responder avaliações", "en": "Read and reply to reviews", "es": "Leer y responder reseñas"}, "url": "https://support.google.com/business/answer/3474050?hl=pt-BR"},
+        {"title": {"pt": "Dicas para receber e responder avaliações", "en": "Tips to get and reply to reviews", "es": "Consejos para recibir y responder reseñas"}, "url": "https://support.google.com/business/answer/3474122?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "mensagens",
+      "name": {"pt": "Chat e mensagens", "en": "Chat and messaging", "es": "Chat y mensajes"},
+      "limit": {
+        "pt": "O chat e o histórico de chamadas saíram do perfil em 31 de julho de 2024; para contas elegíveis, o Google cita contato por SMS ou WhatsApp",
+        "en": "Chat and call history were removed from the profile on 31 July 2024; for eligible accounts, Google mentions contact by text message or WhatsApp",
+        "es": "El chat y el historial de llamadas salieron del perfil el 31 de julio de 2024; para cuentas elegibles, Google menciona contacto por SMS o WhatsApp"
+      },
+      "format": {
+        "pt": "Novas conversas foram bloqueadas em 15 de julho de 2024; o pedido de orçamento pelo chat também saiu",
+        "en": "New conversations were blocked on 15 July 2024; quote requests through chat were also removed",
+        "es": "Las conversaciones nuevas se bloquearon el 15 de julio de 2024; la solicitud de presupuesto por chat también salió"
+      },
+      "forbidden": [
+        {"pt": "Sem regra própria em vigor, porque o recurso saiu", "en": "No rule in force, because the feature was removed", "es": "Sin regla propia vigente, porque la función salió"}
+      ],
+      "recommendations": [],
+      "help": [
+        {"title": {"pt": "Fim do chat e do histórico de chamadas", "en": "Chat and call history discontinued", "es": "Fin del chat y del historial de llamadas"}, "url": "https://support.google.com/business/answer/14919062?hl=en"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "elegibilidade-e-representacao",
+      "name": {"pt": "Elegibilidade e propriedade do perfil", "en": "Eligibility and profile ownership", "es": "Elegibilidad y propiedad del perfil"},
+      "limit": {
+        "pt": "Um perfil por empresa e por local; só o dono ou um representante autorizado verifica e gerencia",
+        "en": "One profile per business and location; only the owner or an authorized representative verifies and manages it",
+        "es": "Un perfil por empresa y por local; solo el dueño o un representante autorizado lo verifica y gestiona"
+      },
+      "format": {
+        "pt": "A empresa precisa ter contato presencial com clientes no horário informado, no endereço ou indo até eles",
+        "en": "The business must make in person contact with customers during stated hours, at the address or by going to them",
+        "es": "La empresa debe tener contacto presencial con clientes en el horario informado, en la dirección o yendo hasta ellos"
+      },
+      "forbidden": [
+        {"pt": "Não elegíveis: imóvel para alugar ou vender, empresa só online, gerador de leads, marca ou organização sem local, aula ou reunião em local sem autoridade para representá-lo", "en": "Not eligible: rental or for sale properties, online only businesses, lead generation agents, brands or organizations without a location, classes or meetings at a venue they do not represent", "es": "No elegibles: inmueble en alquiler o venta, empresa solo en línea, generador de leads, marca u organización sin local, clases o reuniones en un lugar sin autoridad para representarlo"},
+        {"pt": "Representante (inclusive agência de SEO) que reivindica o perfil sem consentimento expresso do dono, faz alegação falsa ou não transfere a propriedade quando o dono pede: pode levar à suspensão do perfil e da conta", "en": "A representative (including an SEO agency) that claims the profile without the owner's express consent, makes false claims or does not transfer ownership when the owner asks: may result in suspension of the profile and the account", "es": "Representante (incluida una agencia de SEO) que reclama el perfil sin consentimiento expreso del dueño, hace afirmaciones falsas o no transfiere la propiedad cuando el dueño lo pide: puede llevar a la suspensión del perfil y de la cuenta"},
+        {"pt": "Motivos de suspensão citados pelo Google: conta sem boa situação, padrão de violações, empresa que não existe no local, caixa postal, mudança de identidade e mudança de local sem perfil novo", "en": "Suspension reasons Google lists: an account not in good standing, a pattern of violations, a business that does not exist at the location, P.O. boxes, change of identity and moving without a new profile", "es": "Motivos de suspensión que cita Google: cuenta sin buena situación, patrón de infracciones, empresa que no existe en el local, apartado postal, cambio de identidad y cambio de local sin perfil nuevo"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta o representante a manter o dono informado, usar o telefone e o site oficiais da empresa e transferir a propriedade assim que o dono pedir",
+            "en": "Google tells representatives to keep the owner informed, use the business's official phone and website and transfer ownership as soon as the owner asks",
+            "es": "Google indica al representante mantener informado al dueño, usar el teléfono y el sitio oficiales de la empresa y transferir la propiedad en cuanto el dueño lo pida"
+          },
+          "source_type": "google",
+          "source": "Qualificação e propriedade do Perfil da Empresa",
+          "url": "https://support.google.com/business/answer/13763036?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Qualificação e propriedade do Perfil da Empresa", "en": "Business Profile eligibility and ownership", "es": "Elegibilidad y propiedad del Perfil de Empresa"}, "url": "https://support.google.com/business/answer/13763036?hl=pt-BR"},
+        {"title": {"pt": "Visão geral das políticas do Perfil da Empresa", "en": "Business Profile policies overview", "es": "Resumen de las políticas del Perfil de Empresa"}, "url": "https://support.google.com/business/answer/13762416?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "suspensao-e-contestacao",
+      "name": {"pt": "Suspensão e contestação", "en": "Suspension and appeal", "es": "Suspensión y apelación"},
+      "limit": {
+        "pt": "Uma contestação por suspensão, pela ferramenta oficial; prazo de resposta não publicado",
+        "en": "One appeal per suspension, through the official tool; response time not published",
+        "es": "Una apelación por suspensión, por la herramienta oficial; plazo de respuesta no publicado"
+      },
+      "format": {
+        "pt": "Provas com nome e endereço iguais aos do perfil: registro oficial, licença comercial, certidão fiscal ou conta de consumo; conta do Google restrita é contestada antes",
+        "en": "Evidence with the same name and address as the profile: official registration, business license, tax certificate or utility bill; a restricted Google Account is appealed first",
+        "es": "Pruebas con nombre y dirección iguales a los del perfil: registro oficial, licencia comercial, certificado fiscal o factura de servicios; una cuenta de Google restringida se apela antes"
+      },
+      "forbidden": [
+        {"pt": "Criar um perfil novo para a mesma empresa enquanto a original está suspensa", "en": "Creating a new profile for the same business while the original is suspended", "es": "Crear un perfil nuevo para la misma empresa mientras el original está suspendido"}
+      ],
+      "recommendations": [
+        {
+          "text": {
+            "pt": "O Google orienta corrigir o que violou as diretrizes e enviar a contestação uma única vez, com documentos que comprovem nome e endereço do perfil",
+            "en": "Google says to fix what violated the guidelines and submit the appeal once, with documents that prove the profile's name and address",
+            "es": "Google indica corregir lo que violó las directrices y enviar la apelación una sola vez, con documentos que prueben el nombre y la dirección del perfil"
+          },
+          "source_type": "google",
+          "source": "Perfis suspensos e contestação",
+          "url": "https://support.google.com/business/answer/4569145?hl=pt-BR"
+        }
+      ],
+      "help": [
+        {"title": {"pt": "Perfis suspensos e contestação", "en": "Suspended profiles and appeals", "es": "Perfiles suspendidos y apelaciones"}, "url": "https://support.google.com/business/answer/4569145?hl=pt-BR"}
+      ],
+      "checked": "2026-12-18"
+    }
+  ],
+  "excluded": [
+    {"name": "Limite de caracteres do nome", "reason": {"pt": "O Google não publica limite na Central de Ajuda nem na API. O número que circula vem de fórum de comunidade, que não é fonte oficial.", "en": "Google does not publish a limit in the Help Center or the API. The number that circulates comes from a community forum, which is not an official source.", "es": "Google no publica límite en el Centro de Ayuda ni en la API. El número que circula viene de un foro de comunidad, que no es fuente oficial."}},
+    {"name": "Limite de caracteres de posts e de respostas a avaliações", "reason": {"pt": "Não aparece na Central de Ajuda nem na referência da API. Os números citados em guias de terceiros não foram confirmados em fonte oficial.", "en": "It does not appear in the Help Center or the API reference. The numbers cited in third party guides were not confirmed in an official source.", "es": "No aparece en el Centro de Ayuda ni en la referencia de la API. Los números citados en guías de terceros no se confirmaron en fuente oficial."}},
+    {"name": "Limites de produtos (nome, descrição, preço, foto)", "reason": {"pt": "A página do Editor de produtos não declara limites, e o recurso não está disponível no Brasil. Os limites do Merchant Center são de outro produto.", "en": "The product editor page does not state limits, and the feature is not available in Brazil. Merchant Center limits belong to another product.", "es": "La página del Editor de productos no declara límites, y la función no está disponible en Brasil. Los límites de Merchant Center son de otro producto."}},
+    {"name": "Substituto das perguntas e respostas", "reason": {"pt": "A ligação entre o fim das perguntas e respostas e o recurso de perguntas com Gemini no Maps vem de imprensa e de terceiros. O anúncio oficial do Google não faz essa ligação.", "en": "The link between the end of Q&A and the Gemini question feature in Maps comes from the press and third parties. Google's official announcement does not make that link.", "es": "La relación entre el fin de preguntas y respuestas y la función de preguntas con Gemini en Maps viene de la prensa y de terceros. El anuncio oficial de Google no la establece."}},
+    {"name": "Mensagens por SMS ou WhatsApp", "reason": {"pt": "Citadas na página sobre o fim do chat para contas elegíveis, mas as condições de elegibilidade não foram abertas em fonte oficial.", "en": "Mentioned on the chat discontinuation page for eligible accounts, but the eligibility conditions were not opened in an official source.", "es": "Mencionados en la página sobre el fin del chat para cuentas elegibles, pero las condiciones de elegibilidad no se abrieron en fuente oficial."}},
+    {"name": "Pesquisa de fatores de ranqueamento local de 2026", "reason": {"pt": "É opinião de especialistas, não medição, e é conduzida por uma empresa que vende serviço de SEO local. A lista só usa diretriz do Google ou estudo público de plataforma ou periódico.", "en": "It is expert opinion, not measurement, and it is run by a company that sells local SEO services. The list only uses Google guidelines or public studies by platforms or journals.", "es": "Es opinión de especialistas, no medición, y la realiza una empresa que vende servicios de SEO local. La lista solo usa directrices de Google o estudios públicos de plataformas o revistas."}},
+    {"name": "Estudos de ferramentas citados só em resultado de busca", "reason": {"pt": "Estudos sobre contagem de avaliações, taxa de resposta e volume de perfis apareceram em busca, mas a página original não foi aberta e conferida.", "en": "Studies on review counts, reply rates and profile volume appeared in search results, but the original page was not opened and checked.", "es": "Estudios sobre cantidad de reseñas, tasa de respuesta y volumen de perfiles aparecieron en búsquedas, pero la página original no se abrió ni se verificó."}},
+    {"name": "Limite de horários por dia, de serviços e de atributos", "reason": {"pt": "Nenhuma página oficial lida traz número máximo.", "en": "No official page read gives a maximum number.", "es": "Ninguna página oficial leída da un número máximo."}}
+  ]
+}
