@@ -14,7 +14,7 @@ format, what is not allowed or may lead to removal or suspension, how to
 fill it in according to Google's guidelines or a public study with author
 and year, the link to the Google Help Center and the date of the check.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 > **This list does not promise rankings or results.** It summarizes what
 > Google publishes. Google changes limits and policies without notice:
@@ -33,7 +33,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | Google Search local results, Google Maps, AI Overviews, AI Mode, Gemini |
 | Limitations | Google changes limits without notice; some limits are not published at all. See [Limitations](#limitations) |
 | License | Content CC BY 4.0, code MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`), stable field ids such as `descricao` or `categorias` |
 
 ## Contents
@@ -97,9 +97,6 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 - **Official help.** The Help Center page, in Brazilian Portuguese where
   available. Change `hl=pt-BR` to `hl=en` or `hl=es` in the link to read
   it in another language.
-- **Categories.** The full list of Business Profile categories in English,
-  Portuguese and Spanish is in
-  [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES).
 
 ## Fields
 
@@ -673,7 +670,6 @@ pull request, and fails if the CSVs or the READMEs are out of date.
 
 Other open source repositories by the same author:
 
-- [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES): Google Business Profile categories in English, Portuguese and Spanish, with the same ids, to choose the primary and additional categories.
 - [diretorios-seo-local](https://github.com/LucasFerrazSEO/diretorios-seo-local): Brazilian business directories for local SEO and NAP citations, to keep name, address and phone consistent outside Google.
 - [publicidade-profissoes-regulamentadas](https://github.com/LucasFerrazSEO/publicidade-profissoes-regulamentadas): Advertising rules of Brazilian professional councils for the profile, reviews and posts of regulated professions.
 - [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): JSON-LD templates for Brazilian local businesses, to match the website data with the profile.

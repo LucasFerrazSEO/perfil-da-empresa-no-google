@@ -15,7 +15,7 @@ suspensión, cómo completarlo según las directrices de Google o un estudio
 público con autor y año, el enlace al Centro de Ayuda de Google y la fecha
 de la verificación.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 > **Esta lista no promete posiciones ni resultados.** Resume lo que
 > Google publica. Google cambia límites y políticas sin aviso: revisa la
@@ -34,7 +34,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Resultados locales de la Búsqueda de Google, Google Maps, AI Overviews, AI Mode, Gemini |
 | Limitaciones | Google cambia límites sin aviso; algunos ni se publican. Ver [Limitaciones](#limitaciones) |
 | Licencia | Contenido CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`), ids estables de campo como `descricao` o `categorias` |
 
 ## Contenido
@@ -100,9 +100,6 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 - **Ayuda oficial.** La página del Centro de Ayuda en portugués. Cambia
   `hl=pt-BR` por `hl=es` o `hl=en` en el enlace para leerla en otro
   idioma.
-- **Categorías.** La lista completa de categorías del Perfil de Empresa en
-  inglés, portugués y español está en
-  [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES).
 
 ## Campos
 
@@ -676,7 +673,6 @@ pull request, y falla si los CSV o los README están desactualizados.
 
 Otros repositorios abiertos del mismo autor:
 
-- [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES): Categorías del Perfil de Empresa en inglés, portugués y español, con los mismos ids, para elegir la categoría principal y las adicionales.
 - [diretorios-seo-local](https://github.com/LucasFerrazSEO/diretorios-seo-local): Directorios brasileños para SEO local y citas NAP, para mantener nombre, dirección y teléfono iguales fuera de Google.
 - [publicidade-profissoes-regulamentadas](https://github.com/LucasFerrazSEO/publicidade-profissoes-regulamentadas): Reglas de publicidad de los consejos profesionales de Brasil para el perfil, las reseñas y las publicaciones de profesiones reguladas.
 - [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): Plantillas JSON-LD para empresas locales brasileñas, para alinear los datos del sitio con los del perfil.
